@@ -1,0 +1,18 @@
+{
+  "name": "tourdecote",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "check": "node scripts/check.mjs",
+    "build": "node scripts/check.mjs --strict && next build",
+    "start": "next start"
+  },
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "dependencies": {
+    "next": "16.5.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  }
+}

@@ -1,5 +1,10 @@
 .DS_Store
 .claude/
 node_modules/
+.next/
+.vercel/
+.env*
+dist/
 versiya-1/
 *.zip
+AGENTS.md

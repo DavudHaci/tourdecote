@@ -1,17 +1,29 @@
 # Tour de Cote: Fransa üçün mərc saytları və mərcin real qiyməti
 
-Statik saytdır. Kitabxana tələb etmir, yalnız Node.js lazımdır.
+Next.js (App Router) saytıdır, bütün səhifələr build vaxtı statik yığılır. Node.js 20.9+ lazımdır.
+
+```bash
+npm install
+npm run dev     # http://localhost:3000
+npm run check   # site.config.json yoxlaması
+npm run build   # ciddi yoxlama + next build
+```
+
+- `site.config.json`: brendlər, linklər, naşir və hostinq məlumatı. `content/notes.json`: ANJ qərarlarının xülasələri.
+- `app/`: səhifələr (qovluğun adı ünvandır, məsələn `app/aide.html` → `/aide.html`). Brend səhifələri `app/[slug]` qovluğundan yaranır.
+- `components/`: alətlər və ümumi hissələr. `public/`: şrift və Hökumət loqosu.
+
+Vercel `main` budağına hər push-dan sonra saytı özü yığır.
 
 ## Yayımdan əvvəl
 
 1. `site.config.json` faylını doldurun.
-   - **Məcburi:** `domain` (yalnız ad, `https://` olmadan), `publisher.name`, `publisher.email`. Bunlar boşdursa səhifələr `noindex` qalır və `--strict` dayanır.
+   - **Məcburi:** `domain` (yalnız ad, `https://` olmadan), `publisher.name`, `publisher.email`. Bunlar boşdursa build dayanır.
    - **Fransa qanunu istəyir, Google yox:** naşirin ünvanı, qeydiyyat nömrəsi, telefonu, məsul şəxs (`director`), hostinqin adı, ünvanı, telefonu və Hökumət loqosu (`governmentLogo`). Boş olanda build xəbərdarlıq edir, amma dayanmır.
    - Qalan boş sahələr könüllüdür, cümləsi saytda görünmür.
 2. ANJ reyestrini yenidən yoxlayın və `registerCheckedOn` tarixini yeniləyin: https://www.anj.fr/offre-de-jeu-et-marche/operateurs-agrees
 3. Operator linklərini Fransadan açın. Genybet və PMU saytda göstərilmir, çünki açılan səhifənin idman mərcləri olduğu təsdiqlənməyib. Uyğun səhifə tapsanız, `linkOut: true` və `listed: true` edin.
-4. `node build.mjs --strict` işlədin. Boş sahə varsa və ya reyestr tarixi 30 gündən köhnədirsə, build dayanır.
-5. `dist/` qovluğunun içindəkiləri saytın kök qovluğuna yükləyin və `404.html` səhifəsini hostinqdə 404 kimi qurun.
+4. `npm run build` işlədin. Məcburi sahə boşdursa və ya reyestr tarixi 30 gündən köhnədirsə, build dayanır. Vercel-də də belədir: canlı sayt işləməyə davam edir, amma yeni versiya reyestr yoxlanana qədər çıxmır.
 
 ## Affiliate linki əlavə edəndə
 
@@ -30,7 +42,7 @@ Statik saytdır. Kitabxana tələb etmir, yalnız Node.js lazımdır.
 - Saytda yalnız `listed: true` olan operatorlar görünür (indi 4: Betsson, bwin, CircusBet, DAZN Bet). Qalanları `site.config.json` faylında saxlayın: ünvan yoxlayıcısı onları tanımalıdır, yoxsa qanuni saytı şübhəli göstərər.
 - Siyahının seçmə və kommersiya xarakterli olduğunu deyən cümlələri silməyin.
 - Siyahıya ANJ reyestrində olmayan sayt və ya onlayn kazino əlavə etməyin.
-- "Protections" səhifəsindəki qeydlər ANJ-nin 22 yanvar 2026 tarixli qərarlarının xülasəsidir. Yeni qərar çıxanda `live`, `liveNote`, `decision` və `decisionUrl` sahələrini birlikdə yeniləyin. Brend səhifələrindəki xülasələr və müqayisə cədvəli `src/notes.json` faylındadır: eyni tənqid bir neçə operatora aiddirsə, hamısında eyni yazın.
+- "Protections" səhifəsindəki qeydlər ANJ-nin 22 yanvar 2026 tarixli qərarlarının xülasəsidir. Yeni qərar çıxanda `live`, `liveNote`, `decision` və `decisionUrl` sahələrini birlikdə yeniləyin. Brend səhifələrindəki xülasələr və müqayisə cədvəli `content/notes.json` faylındadır: eyni tənqid bir neçə operatora aiddirsə, hamısında eyni yazın.
 
 ## Google Ads sertifikatı
 
@@ -41,4 +53,4 @@ Statik saytdır. Kitabxana tələb etmir, yalnız Node.js lazımdır.
 
 Qayda: https://support.google.com/adspolicy/answer/15132179
 
-Roboto şrifti SIL Open Font License ilə paylanır (`roboto-LICENSE.txt`).
+Roboto şrifti SIL Open Font License ilə paylanır (`public/roboto-LICENSE.txt`).
