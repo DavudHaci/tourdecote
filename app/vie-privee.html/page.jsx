@@ -26,7 +26,7 @@ export default function ViePrivee() {
         <p>Vous pouvez retirer votre consentement à tout moment, sans effet sur les traitements déjà réalisés. Utilisez « Gérer mes cookies » en bas de chaque page.</p>
       </> : <p>Ce site n’en dépose aucun. Il ne charge ni outil de mesure, ni police, ni image depuis un autre service. Aucun bandeau n’est donc nécessaire.</p>}
       <h2>Qui y a accès</h2>
-      <p>L’éditeur et l’hébergeur{host.name && ` (${host.name}, établi aux États-Unis, où ces données peuvent être traitées)`}{googleTagId && ', et Google si vous avez accepté'}. Vos données ne sont pas vendues. Les sites vers lesquels nous renvoyons appliquent leurs propres règles.</p>
+      <p>L’éditeur, établi en Azerbaïdjan, l’hébergeur du site ({host.name}, établi aux États-Unis) et, si vous nous écrivez, notre fournisseur de messagerie (Google). {googleTagId && 'Google reçoit aussi les données de mesure si vous avez accepté. '}Ces données peuvent donc être traitées hors de l’Union européenne. Vos données ne sont pas vendues. Les sites vers lesquels nous renvoyons appliquent leurs propres règles.</p>
       <h2>Vos droits</h2>
       <p>Accès, rectification, effacement, limitation et opposition : une demande à <Mail /> suffit. Vous pouvez aussi déposer une réclamation auprès de la <Ext href="https://www.cnil.fr/">CNIL</Ext>.</p>
     </article>

@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import { Ext } from '@/components/ui';
 import NOTES from '@/content/notes.json';
-import { COLS, LIVE, file, meta, ops } from '@/lib/site';
+import { COLS, LIVE, file, meta, ops, total } from '@/lib/site';
 
 export const metadata = meta('protections.html', 'Pari en direct : protections comparées', 'Auto-exclusion, limites et constats de l’ANJ sur le pari en direct, opérateur par opérateur, avec les décisions officielles.');
 
@@ -13,6 +13,7 @@ export default function Protections() {
       <h1>Le pari en direct, opérateur par opérateur</h1>
       <p className="lead">Le direct enchaîne les décisions en quelques secondes. L’ANJ le range parmi les offres à risque accru de jeu excessif. Voici ce que ses décisions de janvier 2026 disent des protections de {ops.length} opérateurs.</p>
       <p>Source : les décisions du 22 janvier 2026 sur les plans d’actions contre le jeu excessif. Elles s’appuient en partie sur les déclarations des opérateurs. Un outil a pu changer depuis : vérifiez-le dans votre compte avant de jouer.</p>
+      <p>Cette comparaison n’est pas exhaustive : elle porte sur {ops.length} des {total} opérateurs agréés par l’ANJ pour les paris sportifs. Ce choix est commercial. <Link href="/transparence.html">Conditions de référencement</Link></p>
       <p>Chaque décision contient d’autres remarques, favorables ou non. Nous résumons surtout ce qui touche au direct. Dans chaque groupe, l’ordre est alphabétique.</p>
       <nav className="jump" aria-label="Catégories">{groups.map(g => <a key={g.id} href={`#${g.id}`}>{g.title} ({g.members.length})</a>)}</nav>
       {groups.map(g => (

@@ -56,7 +56,7 @@ export default async function Operator({ params }) {
           <p>{same.length > 0 && <>Nous avons classé dans le même groupe : {same.map((x, k) => <Fragment key={x.domain}>{k > 0 && (k === same.length - 1 ? ' et ' : ', ')}<Link href={`/${file(x)}`}>{x.brand}</Link></Fragment>)}. </>}Un outil a pu changer depuis cette décision. Vérifiez-le dans votre compte avant de jouer.</p>
           <p><Link href="/protections.html">Comparer les {ops.length} opérateurs</Link></p>
           <h2>Ce que l’ANJ dit de {o.brand}</h2>
-          <p>Résumé de la même décision, rendue le 22 janvier 2026. Elle s’appuie en partie sur les déclarations de l’opérateur. L’ANJ a approuvé son plan d’actions sous réserve de prescriptions, comme ceux des 14 autres opérateurs examinés.</p>
+          <p>Résumé de la même décision, rendue le 22 janvier 2026. Elle s’appuie en partie sur les déclarations de l’opérateur. L’ANJ a approuvé son plan d’actions sous réserve de prescriptions.</p>
           <dl className="grid5">{COLS.map((c, k) => <div key={c}><dt>{c}</dt><dd>{n.table[k] === '–' ? 'Non mentionné' : n.table[k]}</dd></div>)}</dl>
           <h3>Outils pour le joueur</h3><Items of={n.tools} />
           <h3>Repérage et accompagnement</h3><Items of={[...n.support, ...(n.detect ? [DETECT[n.detect]] : [])]} />

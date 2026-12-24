@@ -18,7 +18,7 @@ Vercel `main` budağına hər push-dan sonra saytı özü yığır.
 ## Yayımdan əvvəl
 
 1. `site.config.json` faylını doldurun.
-   - **Məcburi:** `domain` (yalnız ad, `https://` olmadan), `publisher.name`, `publisher.email`. Bunlar boşdursa build dayanır.
+   - **Məcburi:** `domain` (yalnız ad, `https://` olmadan; Vercel-də əsas olan ünvan, indi `www.tourdecote.com`), `publisher.name`, `publisher.email`. Bunlar boşdursa build dayanır.
    - **Fransa qanunu istəyir, Google yox:** naşirin ünvanı, qeydiyyat nömrəsi, telefonu, məsul şəxs (`director`), hostinqin adı, ünvanı, telefonu və Hökumət loqosu (`governmentLogo`). Boş olanda build xəbərdarlıq edir, amma dayanmır.
    - Qalan boş sahələr könüllüdür, cümləsi saytda görünmür.
 2. ANJ reyestrini yenidən yoxlayın və `registerCheckedOn` tarixini yeniləyin: https://www.anj.fr/offre-de-jeu-et-marche/operateurs-agrees
