@@ -1,0 +1,352 @@
+{
+ "bwin": {
+  "detect": "trop",
+  "tools": [
+   "Pas de publicité pendant les pauses des tournois de poker.",
+   "Sur le Twister, un format de poker rapide, le montant maximal des gains par semaine a été réduit et le classement est passé de quotidien à hebdomadaire."
+  ],
+  "support": [
+   "Les mesures dépendent du niveau de risque. L’opérateur réagit plus vite quand un joueur reste à un niveau élevé."
+  ],
+  "asks": [
+   "Démontrer que le repérage et l’accompagnement des joueurs sont efficaces.",
+   "Évaluer l’effet des changements apportés au Twister."
+  ],
+  "minors": "La décision ne signale pas de point particulier sur la détection des mineurs.",
+  "table": [
+   "–",
+   "–",
+   "–",
+   "Suggérée",
+   "–"
+  ]
+ },
+ "Betclic": {
+  "detect": "trop",
+  "tools": [
+   "Un tableau de bord de la pratique de jeu est disponible.",
+   "Aucun retour comparatif sur la pratique n’est proposé.",
+   "D’après l’opérateur, les tournois de poker rapides ont été allongés et leurs mises plafonnées."
+  ],
+  "support": [
+   "Un algorithme calcule un niveau de risque chaque semaine. Il ne donne pas d’alerte rapide en cas de perte de contrôle soudaine.",
+   "L’opérateur mesure l’effet de ses actions sur les joueurs à risque, ce que l’ANJ note positivement."
+  ],
+  "asks": [
+   "Laisser le joueur choisir librement ses limites.",
+   "Baisser les montants de dépôt et de mise suggérés."
+  ],
+  "minors": "Le contrôle repose surtout sur les pièces d’identité et les comptes de paiement. Un contrôle de second niveau a été ajouté.",
+  "table": [
+   "Oui",
+   "Non",
+   "Suggérée (direct)",
+   "Suggérée",
+   "–"
+  ]
+ },
+ "Betsson": {
+  "detect": "trop",
+  "tools": [
+   "Le joueur reçoit un retour personnalisé sur sa pratique.",
+   "Le tableau de bord de la pratique de jeu n’était pas encore déployé. L’opérateur déclarait vouloir le mettre en place en 2026."
+  ],
+  "support": [
+   "Les mesures sont graduées après étude de chaque situation. Les alertes les plus graves sont traitées en priorité."
+  ],
+  "asks": [
+   "Renforcer l’évaluation du repérage et de l’accompagnement des joueurs.",
+   "Proposer une limite de pertes, en plus des limites existantes. C’est une suggestion de l’ANJ.",
+   "Rendre les outils de modération plus accessibles et plus lisibles."
+  ],
+  "minors": "L’ANJ relève des procédures perfectionnées et un contrôle interne rigoureux. Elle suggère de mieux détecter les mineurs parmi les comptes déjà ouverts.",
+  "table": [
+   "Non, souhaité en 2026",
+   "Retour personnalisé",
+   "Suggérée",
+   "Suggérée",
+   "–"
+  ]
+ },
+ "CircusBet": {
+  "detect": "limite",
+  "tools": [
+   "La durée des sessions est contrôlée pour encourager les pauses.",
+   "Le compte situe la pratique du joueur à partir de ses dépôts, de ses mises et de ses limites. L’ANJ souhaite que cet outil soit mieux mis en avant et expliqué."
+  ],
+  "support": [
+   "Des alertes automatiques et une analyse humaine attribuent une note de risque à chaque joueur.",
+   "Selon le niveau, l’opérateur envoie des e-mails, des notifications ou des SMS, et appelle les joueurs à risque élevé.",
+   "Les joueurs les plus à risque sont exclus des communications commerciales."
+  ],
+  "asks": [
+   "Ne pas envoyer de message automatique de fin d’auto-exclusion à un joueur repéré comme excessif.",
+   "Prévoir des mesures adaptées aux joueurs du programme « VIP ».",
+   "Évaluer le potentiel addictif de toute l’offre, direct et « cash out » compris.",
+   "Évaluer plus clairement l’efficacité du repérage.",
+   "Ajouter un tableau de bord de la pratique de jeu. C’est une suggestion de l’ANJ."
+  ],
+  "minors": "Le contrôle croise l’âge déclaré et l’historique de jeu, examine les photos de profil et vérifie davantage les comptes ouverts à 18 et 19 ans. Un premier audit a été réalisé en 2025.",
+  "table": [
+   "Suggéré",
+   "Oui",
+   "Non (direct)",
+   "Non",
+   "Risque élevé"
+  ]
+ },
+ "DAZN Bet": {
+  "tools": [
+   "Le compte situe la pratique du joueur à partir de ses dépôts, de ses mises et de ses limites. L’ANJ souhaite que cet outil soit mieux mis en avant et expliqué.",
+   "Un contrôle de la durée des sessions était prévu."
+  ],
+  "support": [
+   "Agréé en juillet 2025, l’opérateur présentait son premier plan d’actions.",
+   "L’opérateur prévoyait des e-mails, des notifications, des SMS et des appels selon le niveau de risque. L’efficacité du repérage n’avait pas encore été évaluée."
+  ],
+  "asks": [
+   "Ne pas envoyer de message automatique de fin d’auto-exclusion à un joueur repéré comme excessif.",
+   "Évaluer son offre en tenant compte de ses liens avec le groupe DAZN, diffuseur de compétitions sportives.",
+   "Être particulièrement vigilant sur la banalisation des jeux d’argent, pour protéger les mineurs et les joueurs.",
+   "Ajouter un tableau de bord de la pratique de jeu. C’est une suggestion de l’ANJ."
+  ],
+  "minors": "Le contrôle croise l’âge déclaré et l’historique de jeu, examine les photos de profil et vérifie davantage les comptes ouverts à 18 et 19 ans. L’opérateur doit encore évaluer cette procédure.",
+  "table": [
+   "Suggéré",
+   "Oui",
+   "–",
+   "Suggérée",
+   "Prévus"
+  ]
+ },
+ "Feelingbet": {
+  "detect": "coherent",
+  "tools": [
+   "L’ANJ note une amélioration significative sur le pari en direct, avec l’auto-exclusion dédiée."
+  ],
+  "support": [
+   "Le service client signale trois situations : agressivité, demandes répétées de bonus et demande d’aide pour fermer le compte. Elles sont croisées avec les données de jeu.",
+   "Les messages envoyés sont adaptés au niveau de risque."
+  ],
+  "asks": [
+   "Laisser le joueur choisir librement le montant de ses limites.",
+   "Évaluer ses offres et ses mesures d’accompagnement, ce qui n’est toujours pas fait."
+  ],
+  "minors": "Le dispositif n’a pas été renforcé et repose toujours sur la seule vérification des pièces d’identité.",
+  "table": [
+   "–",
+   "–",
+   "–",
+   "Oui",
+   "–"
+  ]
+ },
+ "Genybet": {
+  "detect": "trop",
+  "tools": [
+   "Le tableau de bord et le retour comparatif sur la pratique sont reportés pour des raisons techniques. Ils restent au calendrier."
+  ],
+  "support": [
+   "Les données de jeu sont maintenant analysées chaque jour, ce que l’ANJ relève avec intérêt.",
+   "De nouveaux indicateurs suivent les variations des mises et des pertes mensuelles."
+  ],
+  "asks": [
+   "Poursuivre l’évaluation du repérage et de l’accompagnement, que l’opérateur a commencée.",
+   "Informer l’ANJ quand le tableau de bord sera déployé."
+  ],
+  "table": [
+   "Reporté",
+   "Reporté",
+   "Suggérée (direct)",
+   "Suggérée",
+   "–"
+  ],
+  "minors": "Une analyse a lieu tous les trois mois sur les comptes des joueurs de 18 à 21 ans. L’ANJ juge l’auto-évaluation du dispositif encore perfectible."
+ },
+ "NetBet": {
+  "detect": "trop",
+  "tools": [
+   "La limite de pertes, la limite de temps joué et l’auto-exclusion du direct existent. L’ANJ aimerait les voir mieux mises en avant, par exemple au moment du pari."
+  ],
+  "support": [
+   "L’opérateur appelle tous les joueurs repérés comme excessifs.",
+   "L’analyse hebdomadaire tient compte du risque propre aux 18-24 ans."
+  ],
+  "asks": [
+   "Baisser les montants de dépôt et de mise suggérés à l’ouverture du compte, jugés encore trop élevés.",
+   "Évaluer l’attrait de son offre pour les mineurs."
+  ],
+  "minors": "Un outil automatisé compare le profil du joueur et son activité. Son efficacité reste à démontrer.",
+  "table": [
+   "–",
+   "–",
+   "Oui",
+   "Oui",
+   "Tous les joueurs excessifs"
+  ]
+ },
+ "OlyBet": {
+  "detect": "coherent",
+  "tools": [
+   "Une auto-exclusion propre au pari en direct est maintenant proposée."
+  ],
+  "support": [
+   "Deux scores de risque sont calculés, l’un par semaine, l’autre par mois. Les cas repérés sont relus à la main.",
+   "L’opérateur envoie des e-mails et passe des appels. Des notifications étaient annoncées."
+  ],
+  "asks": [
+   "Laisser le joueur choisir librement le montant de ses limites.",
+   "Évaluer ses offres de jeux, ce qui n’est pas encore fait même si un comité examine leur caractère addictif.",
+   "Mieux mettre en avant les outils de modération."
+  ],
+  "minors": "Les justificatifs sont vérifiés à l’inscription. Aucun contrôle interne dédié ne mesure l’efficacité du dispositif.",
+  "table": [
+   "–",
+   "–",
+   "Suggérée (direct)",
+   "Oui",
+   "Oui"
+  ]
+ },
+ "PMU": {
+  "detect": "limite",
+  "tools": [
+   "L’ANJ suggère une limite de pertes. L’opérateur déclarait vouloir la mettre en place en 2027."
+  ],
+  "support": [
+   "Certains joueurs classés « rouge » sont appelés, mais seulement la troisième fois qu’ils entrent dans cette catégorie. L’ANJ juge cela trop tardif."
+  ],
+  "asks": [
+   "Revoir les limites : un montant minimum est imposé et les montants suggérés sont élevés.",
+   "Utiliser l’évaluation des risques pour améliorer ses offres de paris.",
+   "Situer la pratique du joueur par rapport à un repère, ce qui n’est pas proposé à ce stade. C’est une suggestion de l’ANJ."
+  ],
+  "minors": "Un second niveau de contrôle a été ajouté. L’ANJ suggère de comparer aussi la pratique de jeu et l’âge déclaré.",
+  "table": [
+   "–",
+   "Non",
+   "Suggérée, souhaitée en 2027",
+   "Suggérée",
+   "Tardifs selon l’ANJ"
+  ]
+ },
+ "PokerStars Sports": {
+  "detect": "trop",
+  "tools": [
+   "Une limite de temps est proposée, ainsi que des limites de pertes pour le poker rapide.",
+   "Ni tableau de bord ni retour comparatif ne sont encore proposés. Un projet est en cours."
+  ],
+  "support": [
+   "Des messages dans l’application et des échanges téléphoniques complètent les e-mails.",
+   "Après une auto-exclusion, le joueur ne reçoit pas de communication commerciale pendant les 30 jours qui suivent sa reprise."
+  ],
+  "asks": [
+   "Rendre plus clairs les intitulés de certains outils, que l’ANJ juge parfois peu lisibles.",
+   "Évaluer son offre, son repérage et son accompagnement, ce qui n’est pas encore fait."
+  ],
+  "minors": "Un compte signalé comme appartenant à un mineur peut être fermé. L’efficacité globale du dispositif n’est toujours pas évaluée.",
+  "table": [
+   "Non, en projet",
+   "Non",
+   "Poker rapide",
+   "Oui",
+   "Oui"
+  ]
+ },
+ "Unibet": {
+  "detect": "trop",
+  "tools": [
+   "Un tableau de bord et un retour comparatif sur la pratique sont en place.",
+   "La limite de pertes devait devenir obligatoire en 2026 pour les joueurs excessifs. Une limite facultative était prévue pour les 18-24 ans.",
+   "Une page nommée Game Control regroupe les ressources de prévention."
+  ],
+  "support": [
+   "Les profils de risque déclenchent des e-mails, des messages dans l’application ou des appels.",
+   "Après une auto-exclusion, le joueur ne reçoit pas de communication commerciale pendant les 30 jours qui suivent sa reprise."
+  ],
+  "asks": [
+   "Évaluer ses offres aussi après leur lancement."
+  ],
+  "minors": "Le dispositif repose uniquement sur la vérification des pièces d’identité. L’ANJ demande de le perfectionner.",
+  "table": [
+   "Oui",
+   "Oui",
+   "Oui",
+   "Suggérée",
+   "Oui"
+  ]
+ },
+ "VBET": {
+  "detect": "limite",
+  "tools": [
+   "La durée des sessions est contrôlée pour encourager les pauses.",
+   "Le compte situe la pratique du joueur à partir de ses dépôts, de ses mises et de ses limites. L’ANJ souhaite que cet outil soit mieux mis en avant et expliqué."
+  ],
+  "support": [
+   "Des alertes automatiques et une analyse humaine attribuent une note de risque à chaque joueur.",
+   "Selon le niveau, l’opérateur envoie des e-mails, des notifications ou des SMS, et appelle les joueurs à risque élevé.",
+   "Les joueurs les plus à risque sont exclus des communications commerciales."
+  ],
+  "asks": [
+   "Ne pas envoyer de message automatique de fin d’auto-exclusion à un joueur repéré comme excessif.",
+   "Prévoir des mesures adaptées aux joueurs du programme « VIP ».",
+   "Évaluer le potentiel addictif de toute l’offre, direct et « cash out » compris.",
+   "Évaluer plus clairement l’efficacité du repérage.",
+   "Ajouter un tableau de bord de la pratique de jeu. C’est une suggestion de l’ANJ."
+  ],
+  "minors": "Le contrôle croise l’âge déclaré et l’historique de jeu, examine les photos de profil et vérifie davantage les comptes ouverts à 18 et 19 ans. Un premier audit a été réalisé en 2025.",
+  "table": [
+   "Suggéré",
+   "Oui",
+   "Non (direct)",
+   "Non",
+   "Risque élevé"
+  ]
+ },
+ "Winamax": {
+  "detect": "trop",
+  "tools": [
+   "Les limites suivent toutes un format hebdomadaire, ce que l’ANJ relève avec intérêt.",
+   "Au poker rapide, le joueur peut fixer une limite de « buy-in » et s’exclure de certains formats."
+  ],
+  "support": [
+   "L’ANJ relève les efforts de l’opérateur pour proposer des mesures aux joueurs repérés comme excessifs, par exemple plafonner certaines limites.",
+   "Au retour au jeu, un joueur encore classé à risque ne reçoit pas de communication commerciale."
+  ],
+  "asks": [
+   "Étendre aux joueurs les plus excessifs les appels prévus pour les gros gagnants. C’est une suggestion de l’ANJ.",
+   "Mesurer l’attrait de ses offres pour les mineurs."
+  ],
+  "minors": "La décision ne signale pas de point particulier sur la détection des mineurs.",
+  "table": [
+   "–",
+   "–",
+   "En projet (direct)",
+   "–",
+   "Gros gagnants"
+  ]
+ },
+ "YESorNO": {
+  "detect": "trop",
+  "tools": [
+   "Des pastilles de couleur aident le joueur à voir le niveau de risque de sa pratique. L’ANJ souhaite que leurs critères soient mieux expliqués.",
+   "Ni tableau de bord ni retour comparatif ne sont proposés."
+  ],
+  "support": [
+   "L’opérateur contacte les joueurs par e-mail et par téléphone."
+  ],
+  "asks": [
+   "Adapter l’accompagnement à chaque niveau de risque.",
+   "L’ANJ relève que la durée d’auto-exclusion n’est pas libre : elle est fixée à 24 heures.",
+   "Mieux informer les joueurs qui demandent une interdiction de jeu, par exemple avec les coordonnées d’organismes d’aide. C’est une suggestion de l’ANJ."
+  ],
+  "minors": "Le dispositif repose en partie sur la vérification des pièces d’identité. L’ANJ demande de le perfectionner.",
+  "table": [
+   "Non",
+   "Non",
+   "–",
+   "–",
+   "Oui"
+  ]
+ }
+}

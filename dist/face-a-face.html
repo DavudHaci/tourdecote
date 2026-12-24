@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Comparer les cotes de deux sites | Tour de Cote</title>
+<meta name="description" content="Saisissez les cotes d’un même match sur deux sites agréés et comparez la part rendue aux parieurs.">
+
+<link rel="canonical" href="https://tourdecote.com/face-a-face.html">
+<meta property="og:title" content="Comparer les cotes de deux sites"><meta property="og:description" content="Saisissez les cotes d’un même match sur deux sites agréés et comparez la part rendue aux parieurs."><meta property="og:locale" content="fr_FR"><meta property="og:type" content="website">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="wrap top">
+  <a class="logo" href="index.html"><svg viewBox="0 0 38 24" fill="none" stroke-width="4" aria-hidden="true"><rect x="2" y="2" width="34" height="20" rx="10" stroke="#0a5cb8"/><path d="M19 22h7a10 10 0 0 0 10-10" stroke="#cf2a1e"/></svg>Tour de Cote</a>
+  <nav aria-label="Navigation principale"><a href="index.html#sites">Sites agréés</a><a href="protections.html">Protections</a><a href="face-a-face.html" aria-current="page">Face-à-face</a><a href="lire-une-cote.html">Lire une cote</a><a href="vos-droits.html">Vos droits</a><a href="aide.html">Aide</a></nav>
+  <span class="adult">Interdit aux moins de 18 ans</span>
+</header>
+<main id="contenu"><article class="wrap page wide"><h1>Un match, deux sites</h1>
+<p class="lead">Relevez les trois cotes du même match, au même moment, sur deux sites. Le calcul montre la part rendue aux parieurs par chacun.</p>
+<form id="duel" class="duel"><fieldset data-side="A"><legend>Site A</legend>
+<label>Opérateur <select name="A-name"><option value="Site A">Site A (exemple)</option><option>Betsson</option><option>bwin</option><option>CircusBet</option><option>DAZN Bet</option></select></label>
+<div class="three"><label>Domicile<input name="A-0" inputmode="decimal" autocomplete="off" value="2,05"></label><label>Nul<input name="A-1" inputmode="decimal" autocomplete="off" value="3,30"></label><label>Extérieur<input name="A-2" inputmode="decimal" autocomplete="off" value="3,55"></label></div>
+<p class="result"><output data-return="A"></output></p><div class="gauge" aria-hidden="true"><i data-gauge="A"></i></div></fieldset><fieldset data-side="B"><legend>Site B</legend>
+<label>Opérateur <select name="B-name"><option value="Site B">Site B (exemple)</option><option>Betsson</option><option>bwin</option><option>CircusBet</option><option>DAZN Bet</option></select></label>
+<div class="three"><label>Domicile<input name="B-0" inputmode="decimal" autocomplete="off" value="1,95"></label><label>Nul<input name="B-1" inputmode="decimal" autocomplete="off" value="3,20"></label><label>Extérieur<input name="B-2" inputmode="decimal" autocomplete="off" value="3,40"></label></div>
+<p class="result"><output data-return="B"></output></p><div class="gauge" aria-hidden="true"><i data-gauge="B"></i></div></fieldset>
+<p id="duel-out" class="duel-out" role="status">Activez JavaScript pour lancer le calcul.</p></form>
+<p class="caption">Le calcul suppose que la marge est répartie de la même façon sur les trois issues. Les cotes affichées au départ sont inventées. Elles ne proviennent d’aucun opérateur.</p>
+<h2>Comment lire le résultat</h2>
+<p>Un site qui rend 92 € sur 100 € en garde 8 €. Plus la part rendue est élevée, moins le pari coûte en moyenne. Elle reste inférieure à 100 € : le parieur est désavantagé des deux côtés.</p>
+<h2>Trois précautions</h2>
+<ul><li>Un seul match ne suffit pas à juger un site. L’écart varie selon le sport et la compétition.</li><li>Les cotes bougent : comparez-les dans la même minute.</li><li>Une cote plus haute n’est pas une raison de miser plus.</li></ul></article></main>
+<footer><div class="wrap">
+  <p><strong>Tous les liens sortants vers des sites de jeux mènent exclusivement à des opérateurs agréés par l’Autorité nationale des jeux (ANJ) et autorisés en France.</strong> Tour de Cote informe et compare. Il n’organise aucun jeu et n’encaisse aucune mise.</p>
+  <p>Jeux d’argent interdits aux moins de 18 ans. <a href="https://www.joueurs-info-service.fr/" rel="noopener">Joueurs Info Service</a>, <a href="tel:+33974751313">09 74 75 13 13</a>. <a href="https://interdictiondejeux.anj.fr/" rel="noopener">Interdiction volontaire de jeux</a>. <a href="https://www.anj.fr/" rel="noopener">Site de l’ANJ</a>.</p>
+  <nav aria-label="Informations sur le site"><a href="transparence.html">Transparence</a><a href="controler-un-site.html">Contrôler un site</a><a href="ma-limite.html">Ma limite</a><a href="lexique.html">Lexique</a><a href="contact.html">Contact</a><a href="mentions-legales.html">Mentions légales</a><a href="vie-privee.html">Vie privée et cookies</a><a href="conditions.html">Conditions d’utilisation</a></nav>
+</div></footer>
+<div class="dock">
+
+<aside class="warning" aria-label="Message de mise en garde"><a href="https://www.joueurs-info-service.fr/" rel="noopener"><div class="txt"><p>LES JEUX D’ARGENT ET DE HASARD PEUVENT ÊTRE DANGEREUX : PERTES D’ARGENT, CONFLITS FAMILIAUX, ADDICTION…</p><p>RETROUVEZ NOS CONSEILS SUR <span class="nb">JOUEURS-INFO-SERVICE.FR</span> (<span class="nb">09-74-75-13-13</span> - APPEL NON SURTAXÉ)</p></div></a></aside>
+</div>
+</body>
+</html>
