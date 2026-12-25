@@ -27,6 +27,8 @@ Vercel `main` budağına hər push-dan sonra saytı özü yığır.
 
 ## Affiliate linki əlavə edəndə
 
+Saytda yazılıb ki, göstərilən hər brendlə affiliate müqaviləsi var (`lib/site.js`, `money`). Müqaviləsi olmayan brendi `listed: true` etməyin, müqavilə bitəndə isə brendi çıxarın.
+
 `affiliateUrl` yazılan kimi brendin kartındakı və brendin öz səhifəsindəki (`operateur-….html`) düymə bu linkə keçir və yanında "Publicité" yazılır. Link olmayanda düymə operatorun rəsmi saytını açır. Brend məlumatları da `site.config.json` faylından gəlir.
 
 - `affiliateUrl` operatorun öz saytına gedirsə, başqa heç nə lazım deyil.

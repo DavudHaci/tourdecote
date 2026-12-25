@@ -10,7 +10,7 @@ export default function Transparence() {
       <h1>Qui parle, et qui paie</h1>
       <p className="lead">{brand} est un site d’information édité par {publisher.name}. Ce n’est ni un opérateur de jeux, ni un site de l’ANJ.</p>
       <h2>Qui figure dans la liste</h2>
-      <p>Au {checked}, l’ANJ a agréé {total} opérateurs de paris sportifs en ligne. Nous en présentons {ops.length} : {names(ops)}. Ce choix est commercial : ce sont des opérateurs avec lesquels l’éditeur a, ou envisage, un lien d’affiliation. Être absent de la liste ne dit rien de la qualité d’un opérateur. Les autres figurent au <Ext href={REGISTER}>registre</Ext>. Un opérateur qui perd son agrément est retiré. Dernier relevé : {checked}. {updateFrequency ? `Fréquence de mise à jour : ${updateFrequency}.` : 'Ce relevé date toujours de moins de 30 jours lors d’une mise à jour du site.'} En cas de différence, fiez-vous au registre.</p>
+      <p>Au {checked}, l’ANJ a agréé {total} opérateurs de paris sportifs en ligne. Nous en présentons {ops.length} : {names(ops)}. Ce choix est commercial : l’éditeur a un contrat d’affiliation avec chacun d’eux. Être absent de la liste ne dit rien de la qualité d’un opérateur. Les autres figurent au <Ext href={REGISTER}>registre</Ext>. Un opérateur qui perd son agrément est retiré. Dernier relevé : {checked}. {updateFrequency ? `Fréquence de mise à jour : ${updateFrequency}.` : 'Ce relevé date toujours de moins de 30 jours lors d’une mise à jour du site.'} En cas de différence, fiez-vous au registre.</p>
       <h2>Dans quel ordre</h2>
       <p>L’ordre est alphabétique. Aucun opérateur ne peut payer pour être placé plus haut. Chaque opérateur a la même fiche. {paidOps.length === ops.length ? 'Chaque bouton porte la mention «\u00a0Publicité\u00a0».' : `Seuls changent la mention «\u00a0Publicité\u00a0»${noLinkOps.length ? ` et, pour ${names(noLinkOps)}, l’absence de lien` : ''}.`}</p>
       {noLinkOps.length > 0 && <>
@@ -23,7 +23,7 @@ export default function Transparence() {
       <p>{money}</p>
       {(paidOps.length > 0 || operatorRelations) && <>
         <h2>Nos liens avec les opérateurs</h2>
-        <p>{paidOps.length > 0 && `Liens d’affiliation : ${names(paidOps)}. `}{operatorRelations && `Autres relations : ${operatorRelations}.`}</p>
+        <p>{paidOps.length > 0 && `L’éditeur a signé un contrat d’affiliation avec ${names(paidOps)}. `}{operatorRelations && `Autres relations : ${operatorRelations}.`}</p>
       </>}
       <h2>Ce que nous ne voyons pas</h2>
       <p>Nous n’avons pas accès aux comptes des joueurs.</p>
